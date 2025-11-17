@@ -2,14 +2,6 @@
 
 ## C++ API Documentation
 
-The complete C++ API reference is generated with Doxygen.
-
-!!! info "Doxygen Location"
-    For now, run `doxygen Doxyfile` locally to generate the API documentation.
-    It will be available at `doxygen/html/index.html`.
-
-## Quick Links (will be available after Doxygen generation)
-
 ### Core Classes
 
 - EntityRegistry - Entity management
@@ -32,14 +24,4 @@ int main() {
     
     return 0;
 }
-```
-
-## Building Documentation Locally
-
-```bash
-# Generate Doxygen docs
-doxygen Doxyfile
-
-# Serve MkDocs locally
-mkdocs serve
 ```

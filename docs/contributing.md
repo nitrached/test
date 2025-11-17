@@ -13,12 +13,10 @@ For detailed contribution guidelines, see [CONTRIBUTING.md on GitHub](https://gi
 
 - Use C++20 features
 - Follow Google C++ Style Guide
-- Add Doxygen comments for public API
 
 ## Documentation
 
 When adding new features, update:
 
 - Architecture docs if needed
-- API reference (Doxygen comments)
 - Tutorials if applicable

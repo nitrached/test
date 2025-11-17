@@ -1,11 +1,10 @@
-# Welcome to Test Doxygen Docs
+# Welcome to Test Docs
 
-This is a test documentation setup using MkDocs Material and Doxygen.
+This is a test documentation setup using MkDocs Material
 
 ## Features
 
 - ✅ Modern documentation with MkDocs Material
-- ✅ C++ API reference with Doxygen
 - ✅ Automatic deployment with ReadTheDocs
 - ✅ Dark/Light theme
 - ✅ Code syntax highlighting
@@ -33,5 +32,4 @@ int main() {
 graph LR
     A[MkDocs] --> B[ReadTheDocs]
     B --> C[GitHub Pages]
-    D[Doxygen] --> C
 ```
