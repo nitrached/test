@@ -1,0 +1,30 @@
+# Project
+PROJECT_NAME           = "Test doxygen docs"
+PROJECT_BRIEF          = "Test doxygen docs"
+#PROJECT_LOGO           = docs/assets/logo.png
+
+# Input
+INPUT                  = src/
+FILE_PATTERNS          = *.hpp *.h *.cpp
+RECURSIVE              = YES
+EXCLUDE                = src/engine/internal/  # Exclude internal impl
+
+# Output
+OUTPUT_DIRECTORY       = doxygen
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = html
+
+# Extraction
+EXTRACT_ALL            = NO   # Only documented entities
+EXTRACT_PRIVATE        = NO   # Only public API
+EXTRACT_STATIC         = NO
+
+# Diagrams
+HAVE_DOT               = YES  # Install graphviz
+CALL_GRAPH             = YES  # Function call graphs
+CALLER_GRAPH           = YES
+COLLABORATION_GRAPH    = YES
+
+# Style
+HTML_EXTRA_STYLESHEET  = docs/doxygen-custom.css
